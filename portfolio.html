@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Olivia Turner</title>
+    <meta name="description" content="Explore Olivia Turner's portfolio of creative projects spanning character design, product development, and brand storytelling.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/portfolio.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav__brand">
+                <a href="/" class="nav__logo">Olivia Turner</a>
+            </div>
+            <ul class="nav__menu">
+                <li><a href="/portfolio.html" class="nav__link nav__link--active">Portfolio</a></li>
+                <li><a href="/gallery.html" class="nav__link">Gallery</a></li>
+                <li><a href="/about.html" class="nav__link">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="portfolio-header">
+            <div class="container">
+                <h1 class="portfolio-header__title">Portfolio</h1>
+                <p class="portfolio-header__subtitle">A collection of creative projects spanning character design, product development, and brand storytelling.</p>
+            </div>
+        </section>
+
+        <section class="portfolio-filters">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn filter-btn--active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="character-design">#CharacterDesign</button>
+                    <button class="filter-btn" data-filter="product-development">#ProductDevelopment</button>
+                    <button class="filter-btn" data-filter="brand-storytelling">#BrandStorytelling</button>
+                    <button class="filter-btn" data-filter="spec-project">#SpecProject</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="portfolio-grid">
+            <div class="container">
+                <div class="projects-grid" id="projectsGrid">
+                    <article class="portfolio-item" data-category="character-design" data-project="character-development">
+                        <div class="portfolio-item__image">
+                            <img src="images/MY DESIGN 2.jpg" alt="Character Development Project" loading="lazy">
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Character Development</h3>
+                            <p class="portfolio-item__description">Exploring character design through storytelling and visual narrative.</p>
+                            <span class="portfolio-item__tag">#CharacterDesign</span>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="product-development" data-project="product-innovation">
+                        <div class="portfolio-item__image">
+                            <img src="images/MY DESIGN 3.jpg" alt="Product Innovation Project" loading="lazy">
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Product Innovation</h3>
+                            <p class="portfolio-item__description">Innovative product design focusing on user experience and functionality.</p>
+                            <span class="portfolio-item__tag">#ProductDevelopment</span>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="spec-project" data-project="ocean-conservation">
+                        <div class="portfolio-item__image">
+                            <img src="images/mood board - 0cean conservation.png" alt="Ocean Conservation Project" loading="lazy">
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Ocean Conservation Initiative</h3>
+                            <p class="portfolio-item__description">A speculative project exploring environmental storytelling through design.</p>
+                            <span class="portfolio-item__tag">#SpecProject</span>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="brand-storytelling" data-project="brand-collaboration">
+                        <div class="portfolio-item__image">
+                            <img src="images/MY DESIGN 4.JPG" alt="Brand Collaboration Project" loading="lazy">
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Brand Collaboration</h3>
+                            <p class="portfolio-item__description">Strategic brand storytelling through visual design and narrative.</p>
+                            <span class="portfolio-item__tag">#BrandStorytelling</span>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="character-design" data-project="creative-expression">
+                        <div class="portfolio-item__image">
+                            <img src="images/MY DESIGN 5.jpg" alt="Creative Expression Project" loading="lazy">
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Creative Expression</h3>
+                            <p class="portfolio-item__description">Artistic exploration of character and form through design.</p>
+                            <span class="portfolio-item__tag">#CharacterDesign</span>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="product-development" data-project="lifestyle-design">
+                        <div class="portfolio-item__image">
+                            <img src="images/MY DESIGN 6.jpg" alt="Lifestyle Design Project" loading="lazy">
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Lifestyle Design</h3>
+                            <p class="portfolio-item__description">Product design for modern lifestyle and contemporary aesthetics.</p>
+                            <span class="portfolio-item__tag">#ProductDevelopment</span>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="brand-storytelling" data-project="visual-narrative">
+                        <div class="portfolio-item__image">
+                            <img src="images/MY DESIGN 7.JPEG" alt="Visual Narrative Project" loading="lazy">
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Visual Narrative</h3>
+                            <p class="portfolio-item__description">Storytelling through compelling visual design and brand identity.</p>
+                            <span class="portfolio-item__tag">#BrandStorytelling</span>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="character-design" data-project="artistic-study">
+                        <div class="portfolio-item__image">
+                            <img src="images/MY ART - Lemons.JPG" alt="Artistic Study Project" loading="lazy">
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Artistic Study</h3>
+                            <p class="portfolio-item__description">Fine art exploration focusing on form, color, and composition.</p>
+                            <span class="portfolio-item__tag">#CharacterDesign</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__links">
+                    <a href="https://www.linkedin.com/in/olivia-turner-bb776223a/" class="footer__link" target="_blank">LinkedIn</a>
+                    <a href="mailto:olivia.turner@email.com" class="footer__link">Contact</a>
+                </div>
+                <p class="footer__text">&copy; 2025 Olivia Turner. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/portfolio.js"></script>
+</body>
+</html>

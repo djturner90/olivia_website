@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olivia Turner - Creative Portfolio</title>
+    <meta name="description" content="Olivia Turner: Fashion Design Student & Creative Strategist. Specializing in character-driven product and brand storytelling through design.">
+
+    <!-- Fonts - Graphik with fallbacks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/design-system.css">
+    <link rel="stylesheet" href="css/homepage.css">
+
+    <!-- Preload critical images -->
+    <link rel="preload" as="image" href="images/Olivia Turner - me.PNG">
+    <link rel="preload" as="image" href="images/MY DESIGN 9.JPG">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navigation" id="navigation">
+        <nav class="nav container">
+            <div class="nav__brand">
+                <a href="/" class="nav__logo" aria-label="Olivia Turner Portfolio Home">
+                    <span class="logo__text">Olivia Turner</span>
+                </a>
+            </div>
+            <ul class="nav__menu" role="menubar">
+                <li role="none">
+                    <a href="/gallery.html" class="nav__link" role="menuitem">Work</a>
+                </li>
+                <li role="none">
+                    <a href="/about.html" class="nav__link" role="menuitem">About</a>
+                </li>
+                <li role="none">
+                    <a href="mailto:olivia.turner@email.com" class="nav__link nav__link--contact" role="menuitem">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="nav__toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="nav__toggle-line"></span>
+                <span class="nav__toggle-line"></span>
+                <span class="nav__toggle-line"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay">
+        <nav class="mobile-nav">
+            <ul class="mobile-nav__menu">
+                <li><a href="/gallery.html" class="mobile-nav__link">Work</a></li>
+                <li><a href="/about.html" class="mobile-nav__link">About</a></li>
+                <li><a href="mailto:olivia.turner@email.com" class="mobile-nav__link">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main class="main">
+        <!-- Hero Section - Immersive Full-Screen -->
+        <section class="hero" id="hero">
+            <div class="hero__background">
+                <div class="hero__image-container">
+                    <img src="images/Olivia Turner - me.PNG" alt="Olivia Turner" class="hero__image" loading="eager">
+                </div>
+                <div class="hero__overlay"></div>
+            </div>
+
+            <div class="hero__content container">
+                <div class="hero__text">
+                    <h1 class="hero__title">
+                        <span class="hero__title-line">Fashion</span>
+                        <span class="hero__title-line">Design</span>
+                        <span class="hero__title-line hero__title-line--accent">Student</span>
+                    </h1>
+                    <p class="hero__subtitle">
+                        Crafting compelling stories through design, character development, and strategic creative thinking.
+                    </p>
+                </div>
+
+                <div class="hero__actions">
+                    <a href="#featured-work" class="btn btn--primary">
+                        <span>View Work</span>
+                        <svg class="btn__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="hero__scroll-indicator">
+                <span class="scroll-text">Scroll to explore</span>
+                <div class="scroll-line"></div>
+            </div>
+
+            <!-- Duke of Edinburgh Award Badge -->
+            <div class="hero__award-badge">
+                <img src="images/gold dofe award.jpg" alt="Duke of Edinburgh Gold Award" class="award-badge__image">
+            </div>
+        </section>
+
+        <!-- Featured Work Section -->
+        <section class="featured-work" id="featured-work">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-header__title">Featured Work</h2>
+                    <p class="section-header__subtitle">
+                        A curated selection of projects showcasing design thinking, creative process, and strategic execution.
+                    </p>
+                </header>
+
+                <div class="work-grid">
+                    <article class="work-card work-card--large" data-aos="fade-up" data-aos-delay="100">
+                        <div class="work-card__image">
+                            <img src="images/MY DESIGN 9.JPG" alt="Automotive Design Collaboration" loading="lazy">
+                            <div class="work-card__overlay">
+                                <div class="work-card__content">
+                                    <h3 class="work-card__title">Automotive Design</h3>
+                                    <p class="work-card__description">Brand collaboration exploring the intersection of fashion and automotive design.</p>
+                                    <span class="work-card__category">Brand Partnership</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="work-card__image">
+                            <img src="images/MY DESIGN 2.jpg" alt="Character Development Project" loading="lazy">
+                            <div class="work-card__overlay">
+                                <div class="work-card__content">
+                                    <h3 class="work-card__title">Character Design</h3>
+                                    <p class="work-card__description">Storytelling through visual narrative and character development.</p>
+                                    <span class="work-card__category">Character Design</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="work-card__image">
+                            <img src="images/mood board - 0cean conservation.png" alt="Ocean Conservation Initiative" loading="lazy">
+                            <div class="work-card__overlay">
+                                <div class="work-card__content">
+                                    <h3 class="work-card__title">Ocean Conservation</h3>
+                                    <p class="work-card__description">Sustainable design initiative combining research and creative strategy.</p>
+                                    <span class="work-card__category">Sustainability</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="work-card__image">
+                            <img src="images/MY DESIGN 3.jpg" alt="Product Innovation" loading="lazy">
+                            <div class="work-card__overlay">
+                                <div class="work-card__content">
+                                    <h3 class="work-card__title">Product Innovation</h3>
+                                    <p class="work-card__description">User-centered design focusing on functionality and aesthetic appeal.</p>
+                                    <span class="work-card__category">Product Design</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="section-footer">
+                    <a href="/gallery.html" class="btn btn--secondary">
+                        <span>View All Work</span>
+                        <svg class="btn__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Philosophy Section -->
+        <section class="philosophy">
+            <div class="container">
+                <div class="philosophy__content">
+                    <div class="philosophy__text">
+                        <h2 class="philosophy__title">Design Philosophy</h2>
+                        <p class="philosophy__description">
+                            I believe that the most compelling products and experiences emerge from deep understanding of human stories and emotional connections. Through strategic thinking and creative excellence, I translate abstract concepts into tangible designs that resonate with audiences.
+                        </p>
+                        <div class="philosophy__principles">
+                            <div class="principle">
+                                <h3 class="principle__title">Strategic Thinking</h3>
+                                <p class="principle__text">Every design decision is informed by research, market understanding, and user needs.</p>
+                            </div>
+                            <div class="principle">
+                                <h3 class="principle__title">Story-Driven</h3>
+                                <p class="principle__text">Compelling narratives are at the heart of memorable design experiences.</p>
+                            </div>
+                            <div class="principle">
+                                <h3 class="principle__title">Human-Centered</h3>
+                                <p class="principle__text">Design serves people - creating connections and solving real problems.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact CTA -->
+        <section class="contact-cta">
+            <div class="container">
+                <div class="cta__content">
+                    <h2 class="cta__title">Let's Create Something Extraordinary</h2>
+                    <p class="cta__description">
+                        Interested in collaboration? I'm always excited to explore new opportunities in entertainment, lifestyle brands, and innovative product development.
+                    </p>
+                    <div class="cta__actions">
+                        <a href="mailto:olivia.turner@email.com" class="btn btn--primary">
+                            <span>Get In Touch</span>
+                        </a>
+                        <a href="/about.html" class="btn btn--secondary">
+                            <span>Learn More</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__links">
+                    <a href="https://www.linkedin.com/in/olivia-turner-bb776223a/" class="footer__link" target="_blank" rel="noopener noreferrer">
+                        <span>LinkedIn</span>
+                        <svg class="footer__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </a>
+                    <a href="mailto:olivia.turner@email.com" class="footer__link">
+                        <span>Contact</span>
+                    </a>
+                </div>
+                <p class="footer__copyright">
+                    &copy; 2025 Olivia Turner. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/homepage.js"></script>
+</body>
+</html>
