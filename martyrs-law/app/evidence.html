@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evidence Library — VenueGuard</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sb-head">
+      <div class="sb-logo">
+        <div class="sb-logo-icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg></div>
+        <span class="sb-logo-text">VenueGuard</span>
+      </div>
+      <div class="sb-tagline">Martyn's Law Readiness</div>
+    </div>
+    <div class="sb-site-pill">
+      <div class="sb-site-dot"></div>
+      <span class="sb-site-name">The Grand Pavilion</span>
+      <span class="sb-site-tier">Enhanced</span>
+    </div>
+    <nav class="sb-nav">
+      <div class="sb-section-label">Platform</div>
+      <a href="dashboard.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>Dashboard</a>
+      <a href="assessment.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>Site Assessment</a>
+      <a href="actions.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>Action Tracker<span class="nav-badge red">8</span></a>
+      <a href="evidence.html" class="nav-item active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>Evidence Library</a>
+      <a href="training.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>Training Records</a>
+      <div class="sb-section-label">Reporting</div>
+      <a href="board.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><line x1="2" y1="20" x2="22" y2="20"/></svg>Board Dashboard</a>
+      <a href="#" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 102.13-9.36L1 10"/></svg>Annual Review</a>
+    </nav>
+    <div class="sb-footer">
+      <div class="sb-user">
+        <div class="sb-avatar">JT</div>
+        <div><div class="sb-user-name">James Turner</div><div class="sb-user-role">Responsible Person</div></div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-crumb">
+        <a href="dashboard.html">Dashboard</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        <strong>Evidence Library</strong>
+      </div>
+      <div class="law-deadline-chip">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Deadline: April 2027
+      </div>
+      <div class="compliance-chip"><span class="score">67%</span>Compliant</div>
+      <button class="btn btn-primary btn-sm">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:13px;height:13px"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        Upload Document
+      </button>
+    </div>
+
+    <div class="page">
+      <div class="page-hd">
+        <div class="page-title">Evidence Library</div>
+        <div class="page-sub">23 of 30 required documents filed · 14.2 GB of 50 GB used · All documents version-controlled</div>
+      </div>
+
+      <!-- Required docs progress -->
+      <div class="alert alert-amber">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        <div><strong>7 required documents are missing.</strong> SIA regulations require specific evidence to be on file for an Enhanced Tier site. Missing: Invacuation SOP, Lockdown Drill Report, CTSA Engagement Letter, Annual Review (2025), Security Lighting Survey, and 2 training certificates.</div>
+      </div>
+
+      <!-- Upload zone -->
+      <div class="upload-zone mb-20">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+        <div class="upload-zone-title">Drag &amp; drop files here, or click to browse</div>
+        <div class="upload-zone-hint">PDF, DOCX, XLSX, JPG, PNG, MP4 · Max 500 MB per file</div>
+      </div>
+
+      <!-- Category tabs + table -->
+      <div class="filter-bar">
+        <div class="filter-tabs">
+          <button class="filter-tab active">All Documents (23)</button>
+          <button class="filter-tab">Security Plans (4)</button>
+          <button class="filter-tab">Risk Assessments (5)</button>
+          <button class="filter-tab">Procedures (3)</button>
+          <button class="filter-tab">Training Certs (8)</button>
+          <button class="filter-tab">Inspections (3)</button>
+        </div>
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" class="search-input" placeholder="Search documents…">
+        </div>
+      </div>
+
+      <!-- Required documents checklist -->
+      <div class="card mb-16">
+        <div class="card-hd">
+          <div>
+            <div class="card-title">Required Evidence Checklist — Enhanced Tier</div>
+            <div class="card-sub">Documents required by the Terrorism (Protection of Premises) Act 2025</div>
+          </div>
+          <div class="badge badge-amber">7 missing</div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px 24px">
+
+          <div class="flex items-center gap-8" style="padding:6px 0;border-bottom:1px solid var(--border)">
+            <div style="width:18px;height:18px;border-radius:4px;background:var(--green);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:11px;font-weight:700">✓</div>
+            <span style="font-size:13px">SIA Registration Certificate</span>
+          </div>
+          <div class="flex items-center gap-8" style="padding:6px 0;border-bottom:1px solid var(--border)">
+            <div style="width:18px;height:18px;border-radius:4px;background:var(--green);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:11px;font-weight:700">✓</div>
+            <span style="font-size:13px">Terrorism Protection Plan (current)</span>
+          </div>
+          <div class="flex items-center gap-8" style="padding:6px 0;border-bottom:1px solid var(--border)">
+            <div style="width:18px;height:18px;border-radius:4px;background:var(--green);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:11px;font-weight:700">✓</div>
+            <span style="font-size:13px">Site Risk Assessment</span>
+          </div>
+          <div class="flex items-center gap-8" style="padding:6px 0;border-bottom:1px solid var(--border)">
+            <div style="width:18px;height:18px;border-radius:4px;background:var(--green);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:11px;font-weight:700">✓</div>
+            <span style="font-size:13px">Evacuation Procedure SOP</span>
+          </div>
+          <div class="flex items-center gap-8" style="padding:6px 0;border-bottom:1px solid var(--border)">
+            <div style="width:18px;height:18px;border-radius:4px;background:var(--red);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:11px;font-weight:700">!</div>
+            <span style="font-size:13px;color:var(--red)">Invacuation (Stay Put) SOP — <strong>Missing</strong></span>
+          </div>
+          <div class="flex items-center gap-8" style="padding:6px 0;border-bottom:1px solid var(--border)">
+            <div style="width:18px;height:18px;border-radius:4px;background:var(--red);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:11px;font-weight:700">!</div>
+            <span style="font-size:13px;color:var(--red)">Lockdown Drill Report — <strong>Missing</strong></span>
+          </div>
+          <div class="flex items-center gap-8" style="padding:6px 0;border-bottom:1px solid var(--border)">
+            <div style="width:18px;height:18px;border-radius:4px;background:var(--red);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:11px;font-weight:700">!</div>
+            <span style="font-size:13px;color:var(--red)">CTSA Engagement Letter — <strong>Missing</strong></span>
+          </div>
+          <div class="flex items-center gap-8" style="padding:6px 0;border-bottom:1px solid var(--border)">
+            <div style="width:18px;height:18px;border-radius:4px;background:var(--green);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:11px;font-weight:700">✓</div>
+            <span style="font-size:13px">Staff Training Records (bulk)</span>
+          </div>
+          <div class="flex items-center gap-8" style="padding:6px 0;border-bottom:1px solid var(--border)">
+            <div style="width:18px;height:18px;border-radius:4px;background:var(--amber);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:11px;font-weight:700">6</div>
+            <span style="font-size:13px;color:var(--amber-dark)">Individual Training Certificates — <strong>6 outstanding</strong></span>
+          </div>
+          <div class="flex items-center gap-8" style="padding:6px 0">
+            <div style="width:18px;height:18px;border-radius:4px;background:var(--red);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:11px;font-weight:700">!</div>
+            <span style="font-size:13px;color:var(--red)">Annual Review Report (2025) — <strong>Missing</strong></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Documents table -->
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Document</th>
+              <th>Category</th>
+              <th>Version</th>
+              <th>Uploaded by</th>
+              <th>Date</th>
+              <th>Review due</th>
+              <th>Status</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <div class="flex items-center gap-10">
+                  <div style="width:32px;height:38px;background:#fef2f2;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:var(--red);flex-shrink:0">PDF</div>
+                  <div>
+                    <div style="font-weight:600;font-size:13.5px">Terrorism Protection Plan v2.1</div>
+                    <div style="font-size:11.5px;color:var(--text-muted)">2.4 MB · terrorism-protection-plan-v2.1.pdf</div>
+                  </div>
+                </div>
+              </td>
+              <td><span class="badge badge-blue">Security Plan</span></td>
+              <td>v2.1</td>
+              <td>Sarah Mitchell</td>
+              <td>15 Jun 2026</td>
+              <td><span style="font-size:12.5px">Jun 2027</span></td>
+              <td><span class="badge badge-green"><span class="dot dot-green"></span>Current</span></td>
+              <td>
+                <div class="flex gap-6">
+                  <button class="btn btn-ghost btn-sm">↓</button>
+                  <button class="btn btn-ghost btn-sm">···</button>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="flex items-center gap-10">
+                  <div style="width:32px;height:38px;background:#fef2f2;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:var(--red);flex-shrink:0">PDF</div>
+                  <div>
+                    <div style="font-weight:600;font-size:13.5px">Site Risk Assessment 2026</div>
+                    <div style="font-size:11.5px;color:var(--text-muted)">1.8 MB · site-risk-assessment-2026.pdf</div>
+                  </div>
+                </div>
+              </td>
+              <td><span class="badge badge-amber">Risk Assessment</span></td>
+              <td>v1.0</td>
+              <td>James Turner</td>
+              <td>3 Jun 2026</td>
+              <td><span style="font-size:12.5px">Jun 2027</span></td>
+              <td><span class="badge badge-green"><span class="dot dot-green"></span>Current</span></td>
+              <td>
+                <div class="flex gap-6">
+                  <button class="btn btn-ghost btn-sm">↓</button>
+                  <button class="btn btn-ghost btn-sm">···</button>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="flex items-center gap-10">
+                  <div style="width:32px;height:38px;background:#eff6ff;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--blue);flex-shrink:0">DOCX</div>
+                  <div>
+                    <div style="font-weight:600;font-size:13.5px">Evacuation Procedure SOP</div>
+                    <div style="font-size:11.5px;color:var(--text-muted)">340 KB · evacuation-sop-final.docx</div>
+                  </div>
+                </div>
+              </td>
+              <td><span class="badge badge-purple">Procedure</span></td>
+              <td>v3.2</td>
+              <td>James Turner</td>
+              <td>20 Apr 2026</td>
+              <td><span style="font-size:12.5px">Apr 2027</span></td>
+              <td><span class="badge badge-green"><span class="dot dot-green"></span>Current</span></td>
+              <td>
+                <div class="flex gap-6">
+                  <button class="btn btn-ghost btn-sm">↓</button>
+                  <button class="btn btn-ghost btn-sm">···</button>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="flex items-center gap-10">
+                  <div style="width:32px;height:38px;background:#fef2f2;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:var(--red);flex-shrink:0">PDF</div>
+                  <div>
+                    <div style="font-weight:600;font-size:13.5px">SIA Registration Certificate</div>
+                    <div style="font-size:11.5px;color:var(--text-muted)">156 KB · sia-registration-2026.pdf</div>
+                  </div>
+                </div>
+              </td>
+              <td><span class="badge badge-blue">Security Plan</span></td>
+              <td>—</td>
+              <td>James Turner</td>
+              <td>14 Jan 2026</td>
+              <td><span style="font-size:12.5px">Jan 2027</span></td>
+              <td><span class="badge badge-green"><span class="dot dot-green"></span>Current</span></td>
+              <td>
+                <div class="flex gap-6">
+                  <button class="btn btn-ghost btn-sm">↓</button>
+                  <button class="btn btn-ghost btn-sm">···</button>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="flex items-center gap-10">
+                  <div style="width:32px;height:38px;background:#fef2f2;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:var(--red);flex-shrink:0">PDF</div>
+                  <div>
+                    <div style="font-weight:600;font-size:13.5px">Lee Hurst — CT Awareness Certificate</div>
+                    <div style="font-size:11.5px;color:var(--text-muted)">89 KB · lee-hurst-ct-cert-2026.pdf</div>
+                  </div>
+                </div>
+              </td>
+              <td><span class="badge badge-grey">Training Cert</span></td>
+              <td>—</td>
+              <td>System</td>
+              <td>10 Jun 2026</td>
+              <td><span style="font-size:12.5px">Jun 2028</span></td>
+              <td><span class="badge badge-green"><span class="dot dot-green"></span>Valid</span></td>
+              <td>
+                <div class="flex gap-6">
+                  <button class="btn btn-ghost btn-sm">↓</button>
+                  <button class="btn btn-ghost btn-sm">···</button>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <div class="flex items-center gap-10">
+                  <div style="width:32px;height:38px;background:#fef2f2;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:var(--red);flex-shrink:0">PDF</div>
+                  <div>
+                    <div style="font-weight:600;font-size:13.5px">CCTV Audit Report 2026</div>
+                    <div style="font-size:11.5px;color:var(--text-muted)">1.1 MB · cctv-audit-report-jun26.pdf</div>
+                  </div>
+                </div>
+              </td>
+              <td><span class="badge badge-blue">Inspection</span></td>
+              <td>v1.0</td>
+              <td>Lee Hurst</td>
+              <td>8 Jun 2026</td>
+              <td><span style="font-size:12.5px">Jun 2027</span></td>
+              <td><span class="badge badge-green"><span class="dot dot-green"></span>Current</span></td>
+              <td>
+                <div class="flex gap-6">
+                  <button class="btn btn-ghost btn-sm">↓</button>
+                  <button class="btn btn-ghost btn-sm">···</button>
+                </div>
+              </td>
+            </tr>
+
+            <tr style="opacity:.65">
+              <td>
+                <div class="flex items-center gap-10">
+                  <div style="width:32px;height:38px;background:#eff6ff;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--blue);flex-shrink:0">DOCX</div>
+                  <div>
+                    <div style="font-weight:600;font-size:13.5px">Terrorism Protection Plan v2.0</div>
+                    <div style="font-size:11.5px;color:var(--text-muted)">2.1 MB · Previous version — superseded</div>
+                  </div>
+                </div>
+              </td>
+              <td><span class="badge badge-blue">Security Plan</span></td>
+              <td>v2.0</td>
+              <td>Sarah Mitchell</td>
+              <td>1 Feb 2026</td>
+              <td>—</td>
+              <td><span class="badge badge-grey">Superseded</span></td>
+              <td>
+                <div class="flex gap-6">
+                  <button class="btn btn-ghost btn-sm">↓</button>
+                  <button class="btn btn-ghost btn-sm">···</button>
+                </div>
+              </td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+
+      <div style="font-size:12.5px;color:var(--text-muted);margin-top:12px">
+        Showing 7 of 23 documents · <a href="#" style="color:var(--blue)">Load more</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="../js/app.js"></script>
+</body>
+</html>

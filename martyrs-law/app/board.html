@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Board Dashboard — VenueGuard</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sb-head">
+      <div class="sb-logo">
+        <div class="sb-logo-icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg></div>
+        <span class="sb-logo-text">VenueGuard</span>
+      </div>
+      <div class="sb-tagline">Martyn's Law Readiness</div>
+    </div>
+    <div class="sb-site-pill">
+      <div class="sb-site-dot"></div>
+      <span class="sb-site-name">Portfolio View</span>
+      <span class="sb-site-tier">5 Sites</span>
+    </div>
+    <nav class="sb-nav">
+      <div class="sb-section-label">Platform</div>
+      <a href="dashboard.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>Dashboard</a>
+      <a href="assessment.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>Site Assessment</a>
+      <a href="actions.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>Action Tracker<span class="nav-badge red">8</span></a>
+      <a href="evidence.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>Evidence Library</a>
+      <a href="training.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>Training Records</a>
+      <div class="sb-section-label">Reporting</div>
+      <a href="board.html" class="nav-item active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><line x1="2" y1="20" x2="22" y2="20"/></svg>Board Dashboard</a>
+      <a href="#" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 102.13-9.36L1 10"/></svg>Annual Review</a>
+    </nav>
+    <div class="sb-footer">
+      <div class="sb-user">
+        <div class="sb-avatar">JT</div>
+        <div><div class="sb-user-name">James Turner</div><div class="sb-user-role">Responsible Person</div></div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-crumb">
+        <a href="dashboard.html">Dashboard</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        <strong>Board Dashboard</strong>
+      </div>
+      <div class="law-deadline-chip">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Martyn's Law · April 2027
+      </div>
+      <div class="flex gap-8">
+        <button class="btn btn-outline btn-sm">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:12px;height:12px"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Export PDF Report
+        </button>
+        <button class="btn btn-primary btn-sm">Share with Board</button>
+      </div>
+    </div>
+
+    <div class="page">
+      <div class="page-hd">
+        <div class="flex items-center justify-between">
+          <div>
+            <div class="page-title">Board Compliance Report</div>
+            <div class="page-sub">Grand Pavilion Hospitality Group · 5 sites · Prepared 16 June 2026 · For board meeting 25 June 2026</div>
+          </div>
+          <div style="background:var(--primary);color:#fff;border-radius:var(--r-lg);padding:14px 20px;text-align:center;min-width:120px">
+            <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.5);margin-bottom:4px">Portfolio Score</div>
+            <div style="font-size:36px;font-weight:900;color:var(--amber);line-height:1">64%</div>
+            <div style="font-size:10px;color:rgba(255,255,255,.5);margin-top:3px">↑ 8% vs Mar 2026</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Executive Summary -->
+      <div class="alert alert-amber mb-20">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        <div>
+          <strong>Board action required:</strong> The portfolio is 14 months from the Martyn's Law implementation deadline. Two sites (Midlands Suite, Waterfront Rooms) are at critical risk (&lt;50% compliance). The board should approve budget for external CTSA consultancy and mandatory training programme across all sites. Estimated investment: <strong>£28,000</strong> across the portfolio.
+        </div>
+      </div>
+
+      <!-- Top KPIs -->
+      <div class="grid-4 mb-20">
+        <div class="stat-card">
+          <div class="stat-icon blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+          </div>
+          <div class="stat-label">Sites in Portfolio</div>
+          <div class="stat-value">5</div>
+          <div class="stat-change">3 Enhanced · 2 Standard</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon red">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </div>
+          <div class="stat-label">Total Overdue Actions</div>
+          <div class="stat-value" style="color:var(--red)">23</div>
+          <div class="stat-change down">Across all sites</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon amber">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+          </div>
+          <div class="stat-label">Staff Trained (portfolio)</div>
+          <div class="stat-value">61<span style="font-size:16px;font-weight:600;color:var(--text-muted)">/102</span></div>
+          <div class="stat-change">60% of total workforce</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/></svg>
+          </div>
+          <div class="stat-label">SIA Registrations</div>
+          <div class="stat-value">4<span style="font-size:16px;font-weight:600;color:var(--text-muted)">/5</span></div>
+          <div class="stat-change down">Waterfront Rooms pending</div>
+        </div>
+      </div>
+
+      <!-- Site heatmap + trend -->
+      <div class="grid-2-1 mb-20">
+
+        <!-- Portfolio heatmap -->
+        <div class="card">
+          <div class="card-hd mb-14">
+            <div>
+              <div class="card-title">Site Compliance Heatmap</div>
+              <div class="card-sub">Click a site to view detailed dashboard</div>
+            </div>
+            <div class="badge badge-amber">2 critical</div>
+          </div>
+
+          <div class="heat-grid" style="grid-template-columns:1fr 1fr">
+            <div class="heat-cell green" style="cursor:pointer" onclick="window.location='dashboard.html'">
+              <div class="heat-cell-name">The Grand Pavilion</div>
+              <div class="heat-cell-score">67%</div>
+              <div class="heat-cell-sub">Enhanced · Birmingham</div>
+            </div>
+            <div class="heat-cell green-dark">
+              <div class="heat-cell-name">City Hall Suite</div>
+              <div class="heat-cell-score">81%</div>
+              <div class="heat-cell-sub">Enhanced · Manchester</div>
+            </div>
+            <div class="heat-cell amber">
+              <div class="heat-cell-name">The Orangery</div>
+              <div class="heat-cell-score">59%</div>
+              <div class="heat-cell-sub">Standard · Leeds</div>
+            </div>
+            <div class="heat-cell red">
+              <div class="heat-cell-name">Midlands Suite</div>
+              <div class="heat-cell-score">38%</div>
+              <div class="heat-cell-sub">Enhanced · Coventry ⚠</div>
+            </div>
+          </div>
+
+          <div class="heat-cell red-dark mt-8">
+            <div class="heat-cell-name">Waterfront Rooms — SIA registration pending</div>
+            <div class="heat-cell-score">29%</div>
+            <div class="heat-cell-sub">Enhanced · Bristol · Critical — immediate action required</div>
+          </div>
+        </div>
+
+        <!-- Compliance trend -->
+        <div class="card">
+          <div class="card-hd mb-14">
+            <div class="card-title">Compliance Trend</div>
+            <div class="card-sub">Portfolio average, 6 months</div>
+          </div>
+
+          <!-- Simple bar chart using CSS -->
+          <div style="display:flex;align-items:flex-end;gap:8px;height:120px;margin-bottom:8px">
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+              <div style="font-size:10px;font-weight:700;color:var(--text-muted)">48%</div>
+              <div style="width:100%;background:var(--border);border-radius:4px 4px 0 0;height:58px"></div>
+              <div style="font-size:9px;color:var(--text-muted)">Jan</div>
+            </div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+              <div style="font-size:10px;font-weight:700;color:var(--text-muted)">51%</div>
+              <div style="width:100%;background:var(--border);border-radius:4px 4px 0 0;height:61px"></div>
+              <div style="font-size:9px;color:var(--text-muted)">Feb</div>
+            </div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+              <div style="font-size:10px;font-weight:700;color:var(--text-muted)">55%</div>
+              <div style="width:100%;background:var(--border);border-radius:4px 4px 0 0;height:66px"></div>
+              <div style="font-size:9px;color:var(--text-muted)">Mar</div>
+            </div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+              <div style="font-size:10px;font-weight:700;color:var(--text-muted)">56%</div>
+              <div style="width:100%;background:var(--border);border-radius:4px 4px 0 0;height:67px"></div>
+              <div style="font-size:9px;color:var(--text-muted)">Apr</div>
+            </div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+              <div style="font-size:10px;font-weight:700;color:var(--text-muted)">60%</div>
+              <div style="width:100%;background:var(--border);border-radius:4px 4px 0 0;height:72px"></div>
+              <div style="font-size:9px;color:var(--text-muted)">May</div>
+            </div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+              <div style="font-size:10px;font-weight:700;color:var(--amber-dark)">64%</div>
+              <div style="width:100%;background:var(--amber);border-radius:4px 4px 0 0;height:77px"></div>
+              <div style="font-size:9px;color:var(--text-muted);font-weight:700">Jun</div>
+            </div>
+          </div>
+
+          <div style="border-top:1px solid var(--border);padding-top:10px">
+            <div class="flex items-center justify-between text-xs">
+              <span class="text-muted">Target by Dec 2026</span>
+              <span style="font-weight:700;color:var(--blue)">80%</span>
+            </div>
+            <div class="progress-wrap mt-6" style="height:5px">
+              <div class="progress-fill blue" style="width:80%"></div>
+            </div>
+            <div class="flex items-center justify-between text-xs mt-6">
+              <span class="text-muted">Current: <strong style="color:var(--text)">64%</strong></span>
+              <span class="text-muted">Gap: <strong style="color:var(--amber-dark)">16 points</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Detailed site table -->
+      <div class="card mb-20">
+        <div class="card-hd mb-14">
+          <div class="card-title">Site-by-Site Breakdown</div>
+          <div class="card-sub">For board pack appendix</div>
+        </div>
+
+        <div class="table-wrap" style="border:none;box-shadow:none">
+          <table>
+            <thead>
+              <tr>
+                <th>Site</th>
+                <th>Tier</th>
+                <th>Score</th>
+                <th>Documentation</th>
+                <th>Training</th>
+                <th>Procedures</th>
+                <th>Overdue</th>
+                <th>SIA Status</th>
+                <th>RAG</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="font-weight:600">The Grand Pavilion</td>
+                <td><span class="badge badge-purple">Enhanced</span></td>
+                <td><strong style="color:var(--amber-dark)">67%</strong></td>
+                <td>85%</td>
+                <td>58%</td>
+                <td style="color:var(--red);font-weight:600">45%</td>
+                <td><span class="badge badge-red">8</span></td>
+                <td><span class="badge badge-green">Registered</span></td>
+                <td><div style="width:12px;height:12px;border-radius:50%;background:#f59e0b;margin:auto"></div></td>
+              </tr>
+              <tr>
+                <td style="font-weight:600">City Hall Suite</td>
+                <td><span class="badge badge-purple">Enhanced</span></td>
+                <td><strong style="color:var(--green)">81%</strong></td>
+                <td>92%</td>
+                <td>80%</td>
+                <td>71%</td>
+                <td><span class="badge badge-amber">2</span></td>
+                <td><span class="badge badge-green">Registered</span></td>
+                <td><div style="width:12px;height:12px;border-radius:50%;background:#10b981;margin:auto"></div></td>
+              </tr>
+              <tr>
+                <td style="font-weight:600">The Orangery</td>
+                <td><span class="badge badge-blue">Standard</span></td>
+                <td><strong style="color:var(--amber-dark)">59%</strong></td>
+                <td>70%</td>
+                <td>65%</td>
+                <td>42%</td>
+                <td><span class="badge badge-amber">5</span></td>
+                <td><span class="badge badge-green">Registered</span></td>
+                <td><div style="width:12px;height:12px;border-radius:50%;background:#f59e0b;margin:auto"></div></td>
+              </tr>
+              <tr>
+                <td style="font-weight:600">Midlands Suite</td>
+                <td><span class="badge badge-purple">Enhanced</span></td>
+                <td><strong style="color:var(--red)">38%</strong></td>
+                <td>55%</td>
+                <td>30%</td>
+                <td style="color:var(--red);font-weight:600">28%</td>
+                <td><span class="badge badge-red">6</span></td>
+                <td><span class="badge badge-green">Registered</span></td>
+                <td><div style="width:12px;height:12px;border-radius:50%;background:#ef4444;margin:auto"></div></td>
+              </tr>
+              <tr>
+                <td style="font-weight:600">Waterfront Rooms</td>
+                <td><span class="badge badge-purple">Enhanced</span></td>
+                <td><strong style="color:var(--red)">29%</strong></td>
+                <td>40%</td>
+                <td>20%</td>
+                <td style="color:var(--red);font-weight:600">15%</td>
+                <td><span class="badge badge-red">8</span></td>
+                <td><span class="badge badge-red">Pending ⚠</span></td>
+                <td><div style="width:12px;height:12px;border-radius:50%;background:#dc2626;margin:auto"></div></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Recommended board resolutions -->
+      <div class="card">
+        <div class="card-hd mb-14">
+          <div class="card-title">Recommended Board Resolutions</div>
+          <div class="card-sub">Items for board meeting 25 June 2026</div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div style="display:flex;align-items:flex-start;gap:12px;padding:12px;border:1px solid #fecaca;background:#fef2f2;border-radius:var(--r)">
+            <div style="width:22px;height:22px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0">1</div>
+            <div>
+              <div style="font-weight:700;font-size:13.5px">Approve emergency compliance budget — £28,000</div>
+              <div style="font-size:12.5px;color:var(--text-muted);margin-top:3px">To fund CTSA consultancy across all sites, accelerated training programme, and Waterfront Rooms SIA registration support. Required before 31 August 2026.</div>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:flex-start;gap:12px;padding:12px;border:1px solid #fde68a;background:var(--amber-bg);border-radius:var(--r)">
+            <div style="width:22px;height:22px;border-radius:50%;background:var(--amber-dark);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0">2</div>
+            <div>
+              <div style="font-weight:700;font-size:13.5px">Mandate training completion across all sites by 31 August 2026</div>
+              <div style="font-size:12.5px;color:var(--text-muted);margin-top:3px">41 staff members across the portfolio remain untrained. Board resolution needed to ensure management compliance.</div>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:flex-start;gap:12px;padding:12px;border:1px solid #bfdbfe;background:var(--blue-bg);border-radius:var(--r)">
+            <div style="width:22px;height:22px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0">3</div>
+            <div>
+              <div style="font-weight:700;font-size:13.5px">Appoint Group Compliance Lead</div>
+              <div style="font-size:12.5px;color:var(--text-muted);margin-top:3px">Recommend designating a senior manager as cross-site Martyn's Law compliance coordinator to oversee portfolio-wide readiness.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex justify-between mt-16">
+          <button class="btn btn-outline">Download board pack (PDF)</button>
+          <button class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Email to board members
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="../js/app.js"></script>
+</body>
+</html>
